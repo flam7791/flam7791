@@ -6,6 +6,8 @@ Every repository here is built the same way: a deterministic core with tests in 
 
 ## Selected projects
 
+- **[knowledge-base-readiness](https://github.com/flam7791/knowledge-base-readiness)** - Before building a knowledge agent: which articles it can safely answer from, which service-desk demand has no article, what to fix first, and a business case under labelled assumptions; an agent drafts the service owner's decision note.
+- **[ai-cost-benchmark](https://github.com/flam7791/ai-cost-benchmark)** - Comparable AI unit costs across a peer group without exposing anyone: a shared cost taxonomy, validation, eight KPIs, quartiles with a minimum-contributor rule, consumption imported from the LLM gateway, and an agent that drafts each participant's brief.
 - **[agent-deployment-engagement-kit](https://github.com/flam7791/agent-deployment-engagement-kit)** - A customer-facing AI agent from discovery to the sponsor's widen decision in 12 weeks: bilingual reference agent, escalation policy, offline and red-team gates, pilot metrics, steering note.
 - **[process-mining-to-ai-redesign](https://github.com/flam7791/process-mining-to-ai-redesign)** - From an event log to an AI-first redesign proposal: process mining, AI-fit with hard autonomy caps, an explicit value case, and an agent that drafts the process owner's memo.
 - **[data-governance-stewardship-kit](https://github.com/flam7791/data-governance-stewardship-kit)** - Data governance as an operating model: CDE register with owners and stewards, DAMA-aligned quality rules as code, owner scorecards, issue SLAs, adoption stages.

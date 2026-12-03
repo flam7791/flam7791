@@ -6,6 +6,8 @@ Every repository here is built the same way: a deterministic core with tests in 
 
 ## Selected projects
 
+- **[bank-agent-control-tower](https://github.com/flam7791/bank-agent-control-tower)** - One register for a bank's AI models, assistants and agents: risk tiers, proposed EU AI Act categories, controls sourced to SS1/23, DORA and GDPR, what each agent may do without a human, provider concentration, and an agent that drafts the AI risk committee paper.
+- **[bank-knowledge-assistant](https://github.com/flam7791/bank-knowledge-assistant)** - A staff knowledge assistant for a bank: in-force procedures only, a citation for every step, conduct-risk cases sent to the right team (measured on staff wording it never saw), customer data redacted, and a knowledge-management loop for procedure owners.
 - **[knowledge-base-readiness](https://github.com/flam7791/knowledge-base-readiness)** - Before building a knowledge agent: which articles it can safely answer from, which service-desk demand has no article, what to fix first, and a business case under labelled assumptions; an agent drafts the service owner's decision note.
 - **[ai-cost-benchmark](https://github.com/flam7791/ai-cost-benchmark)** - Comparable AI unit costs across a peer group without exposing anyone: a shared cost taxonomy, validation, eight KPIs, quartiles with a minimum-contributor rule, consumption imported from the LLM gateway, and an agent that drafts each participant's brief.
 - **[agent-deployment-engagement-kit](https://github.com/flam7791/agent-deployment-engagement-kit)** - A customer-facing AI agent from discovery to the sponsor's widen decision in 12 weeks: bilingual reference agent, escalation policy, offline and red-team gates, pilot metrics, steering note.

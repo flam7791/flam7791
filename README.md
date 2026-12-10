@@ -4,6 +4,16 @@ I run AI transformation in regulated organisations, from the first discovery wor
 
 Every repository here is built the same way: a deterministic core with tests in CI, an agent only where language helps, acceptance criteria written before the code, red-team and injection cases in the evals, and synthetic data so everything can be public.
 
+## Start here
+
+| If you are hiring for | Open these first |
+|---|---|
+| AI transformation, portfolio or programme leadership | [ai-value-realisation](https://github.com/flam7791/ai-value-realisation), [ai-adoption-tracker](https://github.com/flam7791/ai-adoption-tracker) |
+| Data and AI governance: policy, controls, ownership | [policy-controls-lifecycle](https://github.com/flam7791/policy-controls-lifecycle), [data-governance-stewardship-kit](https://github.com/flam7791/data-governance-stewardship-kit) |
+| AI in banking and insurance | [bank-agent-control-tower](https://github.com/flam7791/bank-agent-control-tower), [bank-knowledge-assistant](https://github.com/flam7791/bank-knowledge-assistant) |
+| AI product management | [feedback-to-roadmap](https://github.com/flam7791/feedback-to-roadmap), [agent-deployment-engagement-kit](https://github.com/flam7791/agent-deployment-engagement-kit) |
+| AI platforms and engineering | [governed-llm-gateway](https://github.com/flam7791/governed-llm-gateway), [governed-agents](https://github.com/flam7791/governed-agents) |
+
 ## How I run an AI transformation, and where to see it
 
 | Stage | What it takes | Repositories |
@@ -12,7 +22,7 @@ Every repository here is built the same way: a deterministic core with tests in 
 | **Make the case** | Business cases under labelled assumptions; unit costs and KPIs for efficiency, risk and adoption | [knowledge-base-readiness](https://github.com/flam7791/knowledge-base-readiness), [ai-cost-benchmark](https://github.com/flam7791/ai-cost-benchmark) |
 | **Deliver copilots and agents** | Staff assistants and customer-facing agents that cite their sources, escalate what needs a person, and pass offline and red-team gates before a pilot | [bank-knowledge-assistant](https://github.com/flam7791/bank-knowledge-assistant), [copilot-team-knowledge](https://github.com/flam7791/copilot-team-knowledge), [agent-deployment-engagement-kit](https://github.com/flam7791/agent-deployment-engagement-kit), [agentic-procurement-intake](https://github.com/flam7791/agentic-procurement-intake) |
 | **Scale or stop** | Evidence for the board on which pilots to scale, iterate or stop: whether they are used, and what they are worth in figures Finance will sign | [ai-value-realisation](https://github.com/flam7791/ai-value-realisation), [ai-adoption-tracker](https://github.com/flam7791/ai-adoption-tracker) |
-| **Govern** | Model-risk tiers, EU AI Act and DORA, agent permissions, third-party concentration, data quality with named owners | [bank-agent-control-tower](https://github.com/flam7791/bank-agent-control-tower), [ai-act-readiness](https://github.com/flam7791/ai-act-readiness), [data-governance-stewardship-kit](https://github.com/flam7791/data-governance-stewardship-kit), [obligations-register](https://github.com/flam7791/obligations-register) |
+| **Govern** | Policies and controls tested on evidence, model-risk tiers, EU AI Act and DORA, agent permissions, third-party concentration, data quality with named owners | [policy-controls-lifecycle](https://github.com/flam7791/policy-controls-lifecycle), [bank-agent-control-tower](https://github.com/flam7791/bank-agent-control-tower), [ai-act-readiness](https://github.com/flam7791/ai-act-readiness), [data-governance-stewardship-kit](https://github.com/flam7791/data-governance-stewardship-kit), [obligations-register](https://github.com/flam7791/obligations-register) |
 | **Run safely** | A governed platform the use cases run on: gateway, policy engine, cited evidence, standards as CI checks | [governed-llm-gateway](https://github.com/flam7791/governed-llm-gateway), [governed-agents](https://github.com/flam7791/governed-agents), [policy-evidence-mcp](https://github.com/flam7791/policy-evidence-mcp), [governed-ai-platform](https://github.com/flam7791/governed-ai-platform), [ai-engineering-framework](https://github.com/flam7791/ai-engineering-framework) |
 
 ## Financial services
@@ -23,6 +33,7 @@ Every repository here is built the same way: a deterministic core with tests in 
 
 ## Other projects
 
+- **[policy-controls-lifecycle](https://github.com/flam7791/policy-controls-lifecycle)**: a data and AI governance framework that runs on evidence. Each policy's review cycle, each requirement's controls and their test results, exceptions with their expiry, and attestation by business unit go into one run. The governance council gets its decisions, and the paper never calls anything "compliant".
 - **[ai-value-realisation](https://github.com/flam7791/ai-value-realisation)**: what an AI portfolio is actually worth. It keeps claimed, measured and Finance-validated value apart, counts hours freed as capacity rather than cash, nets out what a control group would have done anyway, catches two use cases claiming the same saving, and gives the portfolio board its decisions: scale, fix or stop.
 - **[knowledge-base-readiness](https://github.com/flam7791/knowledge-base-readiness)**: before a knowledge agent is built, it shows which articles the agent can safely answer from, which demand has no article, what to fix first, and whether the business case holds.
 - **[copilot-team-knowledge](https://github.com/flam7791/copilot-team-knowledge)**: makes Microsoft 365 Copilot answer from what a team has actually agreed, using curated knowledge cards published to SharePoint.

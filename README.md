@@ -10,7 +10,7 @@ Every repository here is built the same way: a deterministic core with tests in 
 
 ## Start here
 
-| If you are hiring for | Open these first |
+| If you are looking for | Open these first |
 |---|---|
 | AI transformation, portfolio or programme leadership | [ai-value-realisation](https://github.com/flam7791/ai-value-realisation), [ai-adoption-tracker](https://github.com/flam7791/ai-adoption-tracker) |
 | Data and AI governance: policy, controls, ownership | [policy-controls-lifecycle](https://github.com/flam7791/policy-controls-lifecycle), [data-governance-stewardship-kit](https://github.com/flam7791/data-governance-stewardship-kit) |

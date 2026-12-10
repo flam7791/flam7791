@@ -4,6 +4,10 @@ I run AI transformation in regulated organisations, from the first discovery wor
 
 Every repository here is built the same way: a deterministic core with tests in CI, an agent only where language helps, acceptance criteria written before the code, red-team and injection cases in the evals, and synthetic data so everything can be public.
 
+> **En español.** Dirijo la transformación con IA en organizaciones reguladas, desde el primer taller de descubrimiento hasta una adopción que se refleja en los KPI: identificar y priorizar casos de uso con quienes hacen el trabajo, construir el business case y el marco de KPI, desplegar copilotos y agentes con los equipos de datos, riesgos, cumplimiento, asesoría jurídica y ciberseguridad, e integrar la IA responsable y el gobierno de modelos en la entrega. Empecé en servicios financieros como gestor de carteras en fondos de inversión, y después trabajé en consultoría y en gobierno del dato, de la información y de la IA. Trabajo en inglés, español, italiano y francés.
+>
+> **Por dónde empezar:** transformación y cartera de IA, [ai-value-realisation](https://github.com/flam7791/ai-value-realisation); gobierno del dato y de la IA, [policy-controls-lifecycle](https://github.com/flam7791/policy-controls-lifecycle); banca y seguros, [bank-agent-control-tower](https://github.com/flam7791/bank-agent-control-tower) y [bank-knowledge-assistant](https://github.com/flam7791/bank-knowledge-assistant). Estos cuatro repositorios incluyen un resumen en español.
+
 ## Start here
 
 | If you are hiring for | Open these first |
